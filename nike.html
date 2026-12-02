@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">  
+    <title>Nike - Sneakers Shop</title> 
+    <link rel="stylesheet" href="proyecto.css">
+</head>
+<body>
+    <!-- ENCABEZADO -->
+    <div class="encabezado">
+        <a href="proyecto.html">
+            <img src="logo.png" alt="Sneakers Shop Logo" class="logo">
+        </a>
+        <div class="centro-nav">
+            <a href="proyecto.html" style="text-decoration: none;">
+                <p>Sneakers Shop</p>
+            </a>
+            <nav class="menu">
+                <a href="marcas.html">Marcas</a>
+                <a href="hombre.html">Hombre</a>
+                <a href="mujer.html">Mujer</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+        <div class="acciones-nav">
+            <div class="buscador">
+                <input type="text" placeholder="Buscar tenis...">
+                <button>🔍</button>
+            </div>
+            <a href="carrito.html" class="carrito">🛒 Carrito <span id="contador-carrito" class="contador-carrito">0</span></a>
+        </div>
+    </div>
+
+    <div class="titulo-seccion">
+        <h1>Calzado Nike</h1>
+    </div>
+
+    <div class="catalogo">
+        <!-- PRODUCTO 1 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="nike1.avif" alt="Nike Big Low" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Nike</span>
+                <span class="texto-descripcion">Big Low</span>
+                <span class="texto-precio">$1,999.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Nike Big Low', 1999, 'nike1.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 2 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="nike2.avif" alt="Nike Air Force 1 Low By You" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Nike</span>
+                <span class="texto-descripcion">Air Force 1 Low By You</span>
+                <span class="texto-precio">$2,899.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Nike Air Force 1 Low By You', 2899, 'nike2.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 3 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="nike3.avif" alt="Nike Court Vision Low" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Nike</span>
+                <span class="texto-descripcion">Court Vision Low</span>
+                <span class="texto-precio">$1,799.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Nike Court Vision Low', 1799, 'nike3.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 4 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="nike4.avif" alt="Nike V5 RNR LX" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Nike</span>
+                <span class="texto-descripcion">V5 RNR LX</span>
+                <span class="texto-precio">$2,099.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Nike V5 RNR LX', 2099, 'nike4.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 5 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="nike5.avif" alt="Nike Air Jordan 1 Mid SE" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Nike</span>
+                <span class="texto-descripcion">Air Jordan 1 Mid SE</span>
+                <span class="texto-precio">$2,699.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Nike Air Jordan 1 Mid SE', 2699, 'nike5.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer id="contacto" class="pie-pagina">
+        <div class="contenedor-footer">
+            <div class="columna-footer">
+                <h3>Sneakers Shop</h3>
+                <p>Tu tienda de confianza con el mejor calzado urbano y deportivo 100% original.</p>
+            </div>
+            <div class="columna-footer">
+                <h3>Contáctanos</h3>
+                <p>📱 WhatsApp: +52 55 1234 5678</p>
+                <p>✉️ Correo: ventas@sneakersshop.com</p>
+                <p> </p>
+            </div>
+            <div class="columna-footer">
+                <h3>Ubicación</h3>
+                <p>📍 Av. Té 950, Granjas México, Iztacalco, 08400 Ciudad de México, CDMX</p>
+                <a href="https://maps.google.com" target="_blank" class="enlace-mapa">🗺️ Ver mapa de ubicación</a>
+            </div>
+        </div>
+        <div class="derechos">
+            <p>&copy; 2026 Sneakers Shop - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="carrito.js"></script>
+</body>
+</html>

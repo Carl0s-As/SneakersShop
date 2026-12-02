@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">  
+    <title>Reebok - Sneakers Shop</title> 
+    <link rel="stylesheet" href="proyecto.css">
+</head>
+<body>
+    <!-- ENCABEZADO -->
+    <div class="encabezado">
+        <a href="proyecto.html">
+            <img src="logo.png" alt="Sneakers Shop Logo" class="logo">
+        </a>
+        <div class="centro-nav">
+            <a href="proyecto.html" style="text-decoration: none;">
+                <p>Sneakers Shop</p>
+            </a>
+            <nav class="menu">
+                <a href="marcas.html">Marcas</a>
+                <a href="hombre.html">Hombre</a>
+                <a href="mujer.html">Mujer</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+        <div class="acciones-nav">
+            <div class="buscador">
+                <input type="text" placeholder="Buscar tenis...">
+                <button>🔍</button>
+            </div>
+            <a href="carrito.html" class="carrito">🛒 Carrito <span id="contador-carrito" class="contador-carrito">0</span></a>
+        </div>
+    </div>
+
+    <div class="titulo-seccion">
+        <h1>Calzado Reebok</h1>
+    </div>
+
+    <div class="catalogo">
+        <!-- PRODUCTO 1 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="rebook1.jpeg" alt="Reebok Floatzig 2" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Reebok</span>
+                <span class="texto-descripcion">Floatzig 2</span>
+                <span class="texto-precio">$1,159.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Reebok Floatzig 2', 1159, 'rebook1.jpeg')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 2 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="rebook2.jpeg" alt="Reebok Zig Dynamica 6" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Reebok</span>
+                <span class="texto-descripcion">Zig Dynamica 6</span>
+                <span class="texto-precio">$1,399.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Reebok Zig Dynamica 6', 1399, 'rebook2.jpeg')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 3 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="rebook3.jpeg" alt="Reebok ERS Trainer" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Reebok</span>
+                <span class="texto-descripcion">ERS Trainer</span>
+                <span class="texto-precio">$1,000.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Reebok ERS Trainer', 1000, 'rebook3.jpeg')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 4 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="rebook4.jpeg" alt="Reebok Nano GYM" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Reebok</span>
+                <span class="texto-descripcion">Nano GYM</span>
+                <span class="texto-precio">$1,000.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Reebok Nano GYM', 1000, 'rebook4.jpeg')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 5 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="rebook5.jpeg" alt="Reebok Defiance 88" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Reebok</span>
+                <span class="texto-descripcion">Defiance 88</span>
+                <span class="texto-precio">$1,680.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Reebok Defiance 88', 1680, 'rebook5.jpeg')">Agregar al Carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer id="contacto" class="pie-pagina">
+        <div class="contenedor-footer">
+            <div class="columna-footer">
+                <h3>Sneakers Shop</h3>
+                <p>Tu tienda de confianza con el mejor calzado urbano y deportivo 100% original.</p>
+            </div>
+            <div class="columna-footer">
+                <h3>Contáctanos</h3>
+                <p>📱 WhatsApp: +52 55 1234 5678</p>
+                <p>✉️ Correo: ventas@sneakersshop.com</p>
+                <p> </p>
+            </div>
+            <div class="columna-footer">
+                <h3>Ubicación</h3>
+                <p>📍 Av. Té 950, Granjas México, Iztacalco, 08400 Ciudad de México, CDMX</p>
+                <a href="https://maps.google.com" target="_blank" class="enlace-mapa">🗺️ Ver mapa de ubicación</a>
+            </div>
+        </div>
+        <div class="derechos">
+            <p>&copy; 2026 Sneakers Shop - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="carrito.js"></script>
+</body>
+</html>

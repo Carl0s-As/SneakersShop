@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Marcas - Sneakers Shop</title>
+    <link rel="stylesheet" href="proyecto.css">
+</head>
+<body>
+    <!-- ENCABEZADO -->
+    <div class="encabezado">
+        <a href="proyecto.html">
+            <img src="logo.png" alt="Sneakers Shop Logo" class="logo">
+        </a>
+        <!-- Centro: Título y Menú -->
+        <div class="centro-nav">
+            <a href="proyecto.html" style="text-decoration: none;">
+                <p>Sneakers Shop</p>
+            </a>
+            <nav class="menu">
+                <a href="marcas.html">Marcas</a>
+                <a href="hombre.html">Hombre</a>
+                <a href="mujer.html">Mujer</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+
+        <!-- Derecha: Buscador y Carrito -->
+        <div class="acciones-nav">
+            <div class="buscador">
+                <input type="text" placeholder="Buscar tenis...">
+                <button>🔍</button>
+            </div>
+            <a href="carrito.html" class="carrito">🛒 Carrito <span id="contador-carrito" class="contador-carrito">0</span></a>
+        </div>
+    </div>
+
+    <!-- TÍTULO DE LA SECCIÓN -->
+    <div class="titulo-seccion">
+        <h2>Elige tu marca favorita</h2>
+    </div>
+
+    <!-- CUADRÍCULA DE 10 MARCAS -->
+    <div class="catalogo-marcas">
+        <a href="nike.html" class="tarjeta-marca">
+            <img src="logo-nike.png" alt="Nike" class="logo-marca">
+            <span>Nike</span>
+        </a>
+        <a href="adidas.html" class="tarjeta-marca">
+            <img src="logo-adidas.png" alt="Adidas" class="logo-marca">
+            <span>Adidas</span>
+        </a>
+        <a href="puma.html" class="tarjeta-marca">
+            <img src="logo-puma.png" alt="Puma" class="logo-marca">
+            <span>Puma</span>
+        </a>
+        <a href="reebok.html" class="tarjeta-marca">
+            <img src="logo-rebook.png" alt="Reebok" class="logo-marca">
+            <span>Reebok</span>
+        </a>
+        <a href="vans.html" class="tarjeta-marca">
+            <img src="logo-vans.jpg" alt="Vans" class="logo-marca">
+            <span>Vans</span>
+        </a>
+        <a href="converse.html" class="tarjeta-marca">
+            <img src="logo-converse.png" alt="Converse" class="logo-marca">
+            <span>Converse</span>
+        </a>
+        <a href="newbalance.html" class="tarjeta-marca">
+            <img src="logo-newbalance.jpg" alt="New Balance" class="logo-marca">
+            <span>New Balance</span>
+        </a>
+        <a href="underarmour.html" class="tarjeta-marca">
+            <img src="logo-underarmour.png" alt="Under Armour" class="logo-marca">
+            <span>Under Armour</span>
+        </a>
+        <a href="asics.html" class="tarjeta-marca">
+            <img src="logo-asics.jpg" alt="Asics" class="logo-marca">
+            <span>Asics</span>
+        </a>
+        <a href="fila.html" class="tarjeta-marca">
+            <img src="logo-fila.png" alt="Fila" class="logo-marca">
+            <span>Fila</span>
+        </a>
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer id="contacto" class="pie-pagina">
+        <div class="contenedor-footer">
+            <div class="columna-footer">
+                <h3>Sneakers Shop</h3>
+                <p>Tu tienda de confianza con el mejor calzado urbano y deportivo 100% original.</p>
+            </div>
+            <div class="columna-footer">
+                <h3>Contáctanos</h3>
+                <p>📱 WhatsApp: +52 55 1234 5678</p>
+                <p>✉️ Correo: ventas@sneakersshop.com</p>
+                <p> </p>
+            </div>
+            <div class="columna-footer">
+                <h3>Ubicación</h3>
+                <p>📍 Av. Té 950, Granjas México, Iztacalco, 08400 Ciudad de México, CDMX</p>
+                <a href="https://maps.google.com" target="_blank" class="enlace-mapa">🗺️ Ver mapa de ubicación</a>
+            </div>
+        </div>
+        <div class="derechos">
+            <p>&copy; 2026 Sneakers Shop - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="carrito.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">  
+    <title>Adidas - Sneakers Shop</title> 
+    <link rel="stylesheet" href="proyecto.css">
+</head>
+<body>
+    <!-- ENCABEZADO -->
+    <div class="encabezado">
+        <a href="proyecto.html">
+            <img src="logo.png" alt="Sneakers Shop Logo" class="logo">
+        </a>
+        <div class="centro-nav">
+            <a href="proyecto.html" style="text-decoration: none;">
+                <p>Sneakers Shop</p>
+            </a>
+            <nav class="menu">
+                <a href="marcas.html">Marcas</a>
+                <a href="hombre.html">Hombre</a>
+                <a href="mujer.html">Mujer</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+        <div class="acciones-nav">
+            <div class="buscador">
+                <input type="text" placeholder="Buscar tenis...">
+                <button>🔍</button>
+            </div>
+            <a href="carrito.html" class="carrito">🛒 Carrito <span id="contador-carrito" class="contador-carrito">0</span></a>
+        </div>
+    </div>
+
+    <div class="titulo-seccion">
+        <h1>Calzado Adidas</h1>
+    </div>
+
+    <div class="catalogo">
+        <!-- PRODUCTO 1 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="adidas1.avif" alt="Adidas Spiritain 2000" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Adidas</span>
+                <span class="texto-descripcion">Spiritain 2000</span>
+                <span class="texto-precio">$2,299.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Adidas Spiritain 2000', 2299, 'adidas1.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 2 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="adidas2.avif" alt="Adidas Adipista Audi" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Adidas</span>
+                <span class="texto-descripcion">Adipista Audi</span>
+                <span class="texto-precio">$1,699.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Adidas Adipista Audi', 1699, 'adidas2.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 3 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="adidas3.avif" alt="Adidas ADI2000" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Adidas</span>
+                <span class="texto-descripcion">ADI2000</span>
+                <span class="texto-precio">$2,799.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Adidas ADI2000', 2799, 'adidas3.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 4 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="adidas4.avif" alt="Adidas Groundpulse" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Adidas</span>
+                <span class="texto-descripcion">Groundpulse</span>
+                <span class="texto-precio">$1,699.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Adidas Groundpulse', 1699, 'adidas4.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 5 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="adidas5.avif" alt="Adidas Break Start" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Adidas</span>
+                <span class="texto-descripcion">Break Start</span>
+                <span class="texto-precio">$1,299.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Adidas Break Start', 1299, 'adidas5.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer id="contacto" class="pie-pagina">
+        <div class="contenedor-footer">
+            <div class="columna-footer">
+                <h3>Sneakers Shop</h3>
+                <p>Tu tienda de confianza con el mejor calzado urbano y deportivo 100% original.</p>
+            </div>
+            <div class="columna-footer">
+                <h3>Contáctanos</h3>
+                <p>📱 WhatsApp: +52 55 1234 5678</p>
+                <p>✉️ Correo: ventas@sneakersshop.com</p>
+                <p> </p>
+            </div>
+            <div class="columna-footer">
+                <h3>Ubicación</h3>
+                <p>📍 Av. Té 950, Granjas México, Iztacalco, 08400 Ciudad de México, CDMX</p>
+                <a href="https://maps.google.com" target="_blank" class="enlace-mapa">🗺️ Ver mapa de ubicación</a>
+            </div>
+        </div>
+        <div class="derechos">
+            <p>&copy; 2026 Sneakers Shop - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="carrito.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">  
+    <title>Carrito de Compras - Sneakers Shop</title> 
+    <!-- Conectamos tu archivo CSS -->
+    <link rel="stylesheet" href="proyecto.css">
+</head>
+<body>
+    <!-- ENCABEZADO FIJO -->
+    <header class="encabezado">
+        <a href="proyecto.html">
+            <img src="logo.png" alt="Sneakers Shop Logo" class="logo">
+        </a>
+        
+        <div class="centro-nav">
+            <a href="proyecto.html" style="text-decoration: none;">
+                <p>Sneakers Shop</p>
+            </a>
+            <nav class="menu">
+                <a href="marcas.html">Marcas</a>
+                <a href="hombre.html">Hombre</a>
+                <a href="mujer.html">Mujer</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+
+        <div class="acciones-nav">
+            <div class="buscador">
+                <input type="text" placeholder="Buscar tenis...">
+                <button>🔍</button>
+            </div>
+            <!-- Botón de carrito que lleva a esta misma página -->
+            <a href="carrito.html" class="carrito">🛒 Carrito <span id="contador-carrito" class="contador-carrito">0</span></a>
+        </div>
+    </header>
+
+    <!-- SECCIÓN DEL CARRITO -->
+    <section>
+        <div class="titulo-seccion">
+            <h1>Tu Carrito de Compras</h1>
+        </div>
+
+        <div class="contenedor-carrito">
+            
+            <!-- Aquí adentro JavaScript inyectará automáticamente los tenis guardados -->
+            <div class="lista-productos-carrito" id="lista-carrito">
+                <!-- Se llena con carrito.js -->
+            </div>
+
+            <!-- Resumen del pedido a la derecha -->
+            <div class="resumen-carrito">
+                <h3>Resumen del Pedido</h3>
+                <div class="fila-resumen total-resumen">
+                    <span>Total a pagar:</span>
+                    <span id="total-pago">$0.00</span>
+                </div>
+                <button class="btn-pagar" onclick="limpiarCarrito()">Proceder al Pago</button>
+                <a href="proyecto.html" class="seguir-comprando">← Seguir comprando</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer id="contacto" class="pie-pagina">
+        <div class="contenedor-footer">
+            <div class="columna-footer">
+                <h3>Sneakers Shop</h3>
+                <p>Tu tienda de confianza con el mejor calzado urbano y deportivo 100% original.</p>
+            </div>
+            <div class="columna-footer">
+                <h3>Contáctanos</h3>
+                <p>📱 WhatsApp: +52 55 1234 5678</p>
+                <p>✉️ Correo: ventas@sneakersshop.com</p>
+                <p> </p>
+            </div>
+            <div class="columna-footer">
+                <h3>Ubicación</h3>
+                <p>📍 Av. Té 950, Granjas México, Iztacalco, 08400 Ciudad de México, CDMX</p>
+                <a href="https://maps.google.com" target="_blank" class="enlace-mapa">🗺️ Ver mapa de ubicación</a>
+            </div>
+        </div>
+        <div class="derechos">
+            <p>&copy; 2026 Sneakers Shop - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="carrito.js"></script>
+</body>
+</html>

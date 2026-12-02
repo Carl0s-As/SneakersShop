@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">  
+    <title>Sneakers Shop</title> 
+    <link rel="stylesheet" href="proyecto.css">
+</head>
+<body>
+    <header class="encabezado">
+        <a href="proyecto.html">
+            <img src="logo.png" alt="Sneakers Shop Logo" class="logo">
+        </a>
+        <!-- Centro: Título y Menú de navegación -->
+        <div class="centro-nav">
+            <a href="proyecto.html" style="text-decoration: none;">
+                <p>Sneakers Shop</p>
+            </a>
+            <nav class="menu">
+                <a href="marcas.html">Marcas</a>
+                <a href="hombre.html">Hombre</a>
+                <a href="mujer.html">Mujer</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+        <!-- Derecha: Buscador y Carrito -->
+        <div class="acciones-nav">
+            <div class="buscador">
+                <input type="text" placeholder="Buscar tenis...">
+                <button>🔍</button>
+            </div>
+            <a href="carrito.html" class="carrito">🛒 Carrito <span id="contador-carrito" class="contador-carrito">0</span></a>
+        </div>
+    </header>
+
+    <section>
+    <div class="titulo-seccion">
+        <h1> Lo mas nuevo </h1>
+    </div>
+
+    <div class="catalogo">
+        <!-- PRODUCTO 1 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="tenis1.avif" alt="Tenis 1" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <a href="#" class="enlace-opciones">Nuevo</a>
+                <span class="texto-marca">Adidas</span>
+                <span class="texto-descripcion">Samba OG adidas x Coca-Cola</span>
+                <span class="texto-precio">$3,000.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Adidas Samba OG adidas x Coca-Cola', 3000, 'tenis1.avif')">Agregar al Carrito</button>
+            </div>
+        </div> 
+        <!-- PRODUCTO 2 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="tenis5.avif" alt="Tenis 5" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <a href="#" class="enlace-opciones">Nuevo</a>
+                <span class="texto-marca">Adidas</span>
+                <span class="texto-descripcion">Superstar ST</span>
+                <span class="texto-precio">$3,500.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Adidas Superstar ST', 3500, 'tenis5.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+        <!-- PRODUCTO 3 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="tenis6.avif" alt="Tenis 6" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <a href="#" class="enlace-opciones">Nuevo</a>
+                <span class="texto-marca">Adidas</span>
+                <span class="texto-descripcion">Originals Superstar II x coca-cola</span>
+                <span class="texto-precio">$2,999.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Adidas Originals Superstar II x coca-cola', 2999, 'tenis6.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+        <!-- PRODUCTO 4 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="tenis7.avif" alt="Tenis 7" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <a href="#" class="enlace-opciones">Nuevo</a>
+                <span class="texto-marca">Adidas</span>
+                <span class="texto-descripcion">Superstart ST</span>
+                <span class="texto-precio">$2,699.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Adidas Superstart ST', 2699, 'tenis7.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+        <!-- PRODUCTO 5 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="tenis8.avif" alt="Tenis 7" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <a href="#" class="enlace-opciones">Nuevo</a>
+                <span class="texto-marca">Nike</span>
+                <span class="texto-descripcion">Air Jordan 1 Low SE</span>
+                <span class="texto-precio">$3,599.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Nike Air Jordan 1 Low SE', 3599, 'tenis8.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+        <!-- PRODUCTO 6 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="tenis9.avif" alt="Tenis 7" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <a href="#" class="enlace-opciones">Nuevo</a>
+                <span class="texto-marca">Nike</span>
+                <span class="texto-descripcion">Air Jordan 1 Low</span>
+                <span class="texto-precio">$2,999.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Nike Air Jordan 1 Low', 2999, 'tenis9.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+        <!-- PRODUCTO 7 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="tenis10.avif" alt="Tenis 7" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <a href="#" class="enlace-opciones">Nuevo</a>
+                <span class="texto-marca">Nike</span>
+                <span class="texto-descripcion">Air Jordan 1 Low G</span>
+                <span class="texto-precio">$3,599.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Nike Air Jordan 1 Low G', 3599, 'tenis10.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+        <!-- PRODUCTO 8 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="tenis11.avif" alt="Tenis 7" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <a href="#" class="enlace-opciones">Nuevo</a>
+                <span class="texto-marca">Nike</span>
+                <span class="texto-descripcion">Air Jordan 1 Low</span>
+                <span class="texto-precio">$2,999.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Nike Air Jordan 1 Low', 2999, 'tenis11.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+        <!-- PRODUCTO 9 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="tenis12.webp" alt="Tenis 7" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <a href="#" class="enlace-opciones">Nuevo</a>
+                <span class="texto-marca">New Balance</span>
+                <span class="texto-descripcion">204L</span>
+                <span class="texto-precio">$2,899.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('New Balance 204L', 2899, 'tenis12.webp')">Agregar al Carrito</button>
+            </div>
+        </div>
+        <!-- PRODUCTO 10 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="tenis133.webp" alt="Tenis 7" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <a href="#" class="enlace-opciones">Nuevo</a>
+                <span class="texto-marca">New Balance</span>
+                <span class="texto-descripcion">530</span>
+                <span class="texto-precio">$2,699.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('New Balance 530', 2699, 'tenis133.webp')">Agregar al Carrito</button>
+            </div>
+        </div>
+        <!-- PRODUCTO 11 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="tenis14.webp" alt="Tenis 7" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <a href="#" class="enlace-opciones">Nuevo</a>
+                <span class="texto-marca">New Balance</span>
+                <span class="texto-descripcion">9060</span>
+                <span class="texto-precio">$3,999.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('New Balance 9060', 3999, 'tenis14.webp')">Agregar al Carrito</button>
+            </div>
+        </div>
+        <!-- PRODUCTO 12 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="tenis15.webp" alt="Tenis 7" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <a href="#" class="enlace-opciones">Nuevo</a>
+                <span class="texto-marca">New Balance</span>
+                <span class="texto-descripcion">ABZORB 2000 Luxe</span>
+                <span class="texto-precio">$3,999.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('New Balance ABZORB 2000 Luxe', 3999, 'tenis15.webp')">Agregar al Carrito</button>
+            </div>
+        </div> 
+    </div>
+</section> 
+
+    <!-- PIE DE PÁGINA -->
+    <footer id="contacto" class="pie-pagina">
+        <div class="contenedor-footer">
+            <div class="columna-footer">
+                <h3>Sneakers Shop</h3>
+                <p>Tu tienda de confianza con el mejor calzado urbano y deportivo 100% original.</p>
+            </div>
+            <div class="columna-footer">
+                <h3>Contáctanos</h3>
+                <p>📱 WhatsApp: +52 55 1234 5678</p>
+                <p>✉️ Correo: ventas@sneakersshop.com</p>
+                <p> </p>
+            </div>
+            <div class="columna-footer">
+                <h3>Ubicación</h3>
+                <p>📍 Av. Té 950, Granjas México, Iztacalco, 08400 Ciudad de México, CDMX</p>
+                <a href="https://maps.google.com" target="_blank" class="enlace-mapa">🗺️ Ver mapa de ubicación</a>
+            </div>
+        </div>
+        <div class="derechos">
+            <p>&copy; 2026 Sneakers Shop - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="carrito.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">  
+    <title>Vans - Sneakers Shop</title> 
+    <link rel="stylesheet" href="proyecto.css">
+</head>
+<body>
+    <!-- ENCABEZADO -->
+    <div class="encabezado">
+        <a href="proyecto.html">
+            <img src="logo.png" alt="Sneakers Shop Logo" class="logo">
+        </a>
+        <div class="centro-nav">
+            <a href="proyecto.html" style="text-decoration: none;">
+                <p>Sneakers Shop</p>
+            </a>
+            <nav class="menu">
+                <a href="marcas.html">Marcas</a>
+                <a href="hombre.html">Hombre</a>
+                <a href="mujer.html">Mujer</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+        <div class="acciones-nav">
+            <div class="buscador">
+                <input type="text" placeholder="Buscar tenis...">
+                <button>🔍</button>
+            </div>
+            <a href="carrito.html" class="carrito">🛒 Carrito <span id="contador-carrito" class="contador-carrito">0</span></a>
+        </div>
+    </div>
+
+    <div class="titulo-seccion">
+        <h1>Calzado Vans</h1>
+    </div>
+
+    <div class="catalogo">
+        <!-- PRODUCTO 1 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="vans1.webp" alt="Vans MTE Sk8-Hi Gore-Tex" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Vans</span>
+                <span class="texto-descripcion">MTE Sk8-Hi Gore-Tex</span>
+                <span class="texto-precio">$3,899.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Vans MTE Sk8-Hi Gore-Tex', 3899, 'vans1.webp')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 2 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="vans2.webp" alt="Vans Super Lowpro" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Vans</span>
+                <span class="texto-descripcion">Super Lowpro</span>
+                <span class="texto-precio">$1,799.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Vans Super Lowpro', 1799, 'vans2.webp')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 3 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="vans3.webp" alt="Vans MTE Crosspath XC Gore-Tex" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Vans</span>
+                <span class="texto-descripcion">MTE Crosspath XC Gore-Tex</span>
+                <span class="texto-precio">$3,999.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Vans MTE Crosspath XC Gore-Tex', 3999, 'vans3.webp')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 4 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="vans4.webp" alt="Vans Old Skool Waterproof MTE" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Vans</span>
+                <span class="texto-descripcion">Old Skool Waterproof MTE</span>
+                <span class="texto-precio">$2,899.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Vans Old Skool Waterproof MTE', 2899, 'vans4.webp')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 5 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="vans5.webp" alt="Vans MTE Crosspath XCZ" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Vans</span>
+                <span class="texto-descripcion">MTE Crosspath XCZ</span>
+                <span class="texto-precio">$3,499.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Vans MTE Crosspath XCZ', 3499, 'vans5.webp')">Agregar al Carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer id="contacto" class="pie-pagina">
+        <div class="contenedor-footer">
+            <div class="columna-footer">
+                <h3>Sneakers Shop</h3>
+                <p>Tu tienda de confianza con el mejor calzado urbano y deportivo 100% original.</p>
+            </div>
+            <div class="columna-footer">
+                <h3>Contáctanos</h3>
+                <p>📱 WhatsApp: +52 55 1234 5678</p>
+                <p>✉️ Correo: ventas@sneakersshop.com</p>
+                <p> </p>
+            </div>
+            <div class="columna-footer">
+                <h3>Ubicación</h3>
+                <p>📍 Av. Té 950, Granjas México, Iztacalco, 08400 Ciudad de México, CDMX</p>
+                <a href="https://maps.google.com" target="_blank" class="enlace-mapa">🗺️ Ver mapa de ubicación</a>
+            </div>
+        </div>
+        <div class="derechos">
+            <p>&copy; 2026 Sneakers Shop - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="carrito.js"></script>
+</body>
+</html>
