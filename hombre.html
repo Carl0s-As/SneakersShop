@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">  
+    <title>Hombre - Sneakers Shop</title> 
+    <link rel="stylesheet" href="proyecto.css">
+</head>
+<body>
+    
+    <div class="encabezado">
+        <a href="proyecto.html">
+            <img src="logo.png" alt="Sneakers Shop Logo" class="logo">
+        </a>
+        <div class="centro-nav">
+            <a href="proyecto.html" style="text-decoration: none;">
+                <p>Sneakers Shop</p>
+            </a>
+            <nav class="menu">
+                <a href="marcas.html">Marcas</a>
+                <a href="hombre.html">Hombre</a>
+                <a href="mujer.html">Mujer</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+        <div class="acciones-nav">
+            <div class="buscador">
+                <input type="text" placeholder="Buscar tenis...">
+                <button>🔍</button>
+            </div>
+            <a href="carrito.html" class="carrito">🛒 Carrito <span id="contador-carrito" class="contador-carrito">0</span></a>
+        </div>
+    </div>
+
+    <div class="titulo-seccion">
+        <h1>Calzado para Hombre</h1>
+    </div>
+
+    <div class="catalogo">
+        <!-- PRODUCTO 1 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="nikeh1.avif" alt="Tenis Hombre 1" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Nike</span>
+                <span class="texto-descripcion">V5 RNR</span>
+                <span class="texto-precio">$1,999.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Nike V5 RNR', 1999, 'nikeh1.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 2 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="adidash1.avif" alt="Tenis Hombre 2" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Adidas</span>
+                <span class="texto-descripcion">Samba OG </span>
+                <span class="texto-precio">$2,799.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Adidas Samba OG', 2799, 'adidash1.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 3 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="pumah1.jpg" alt="Tenis Hombre 3" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Puma</span>
+                <span class="texto-descripcion">CA Match</span>
+                <span class="texto-precio">$1,999.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Puma CA Match', 1999, 'pumah1.jpg')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 4 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="newbalance.jpg" alt="Tenis Hombre 4" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">New Balance</span>
+                <span class="texto-descripcion">550 </span>
+                <span class="texto-precio">$2,799.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('New Balance 550', 2799, 'newbalance.jpg')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 5 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="nikeh2.avif" alt="Tenis Hombre 5" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Nike</span>
+                <span class="texto-descripcion">Air Jordan 1 Retro Low OG "Garden"</span>
+                <span class="texto-precio">$3,499.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Nike Air Jordan 1 Retro Low OG Garden', 3499, 'nikeh2.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 6 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="vansh1.jpg" alt="Tenis Hombre 6" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Vans</span>
+                <span class="texto-descripcion">Lowland ComfyCush Leather</span>
+                <span class="texto-precio">$1,799.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Vans Lowland ComfyCush Leather', 1799, 'vansh1.jpg')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 7 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="adidash2.avif" alt="Tenis Hombre 7" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Adidas</span>
+                <span class="texto-descripcion">TYSHAWN II</span>
+                <span class="texto-precio">$2,199.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Adidas TYSHAWN II', 2199, 'adidash2.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 8 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="rebookh1.jpg" alt="Tenis Hombre 8" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Reebok</span>
+                <span class="texto-descripcion">Club C 85 Vintage</span>
+                <span class="texto-precio">$1,999.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Reebok Club C 85 Vintage', 1999, 'rebookh1.jpg')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 9 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="nikeh3.avif" alt="Tenis Hombre 9" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Nike</span>
+                <span class="texto-descripcion">SB Air Force 1 x Yuto</span>
+                <span class="texto-precio">$2,899.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Nike SB Air Force 1 x Yuto', 2899, 'nikeh3.avif')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 10 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="converseh1.jpg" alt="Tenis Hombre 10" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Converse</span>
+                <span class="texto-descripcion">Chuck 70 Canvas Alto</span>
+                <span class="texto-precio">$2,099.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Converse Chuck 70 Canvas Alto', 2099, 'converseh1.jpg')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 11 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="asicsh1.jpg" alt="Tenis Hombre 11" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Asics</span>
+                <span class="texto-descripcion">Gel-1130 Plata</span>
+                <span class="texto-precio">$2,699.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Asics Gel-1130 Plata', 2699, 'asicsh1.jpg')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 12 -->
+        <div class="producto">
+            <div class="imagen-fondo">
+                <img src="pumah2.jpg" alt="Tenis Hombre 12" class="imagen-tenis">
+            </div>
+            <div class="info-producto">
+                <span class="texto-marca">Puma</span>
+                <span class="texto-descripcion">Running Skyrocket Lite 2</span>
+                <span class="texto-precio">$1,399.00</span>
+                <button class="btn-agregar" onclick="agregarCarrito('Puma Running Skyrocket Lite 2', 1399, 'pumah2.jpg')">Agregar al Carrito</button>
+            </div>
+        </div>
+
+    </div> 
+
+    <!-- PIE DE PÁGINA -->
+    <footer id="contacto" class="pie-pagina">
+        <div class="contenedor-footer">
+            <div class="columna-footer">
+                <h3>Sneakers Shop</h3>
+                <p>Tu tienda de confianza con el mejor calzado urbano y deportivo 100% original.</p>
+            </div>
+            <div class="columna-footer">
+                <h3>Contáctanos</h3>
+                <p>📱 WhatsApp: +52 55 1234 5678</p>
+                <p>✉️ Correo: ventas@sneakersshop.com</p>
+                <p> </p>
+            </div>
+            <div class="columna-footer">
+                <h3>Ubicación</h3>
+                <p>📍 Av. Té 950, Granjas México, Iztacalco, 08400 Ciudad de México, CDMX</p>
+                <a href="https://maps.google.com" target="_blank" class="enlace-mapa">🗺️ Ver mapa de ubicación</a>
+            </div>
+        </div>
+        <div class="derechos">
+            <p>&copy; 2026 Sneakers Shop - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="carrito.js"></script>
+</body>
+</html>
